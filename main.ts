@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "In 2027 the corner shop chalkboard says, 'Card machine down, cash only, prices from this morning' — and the queue just nods.";
+  "2027: the corner shop chalkboard says, 'Card down, cash only, prices from this morning' — and the queue just nods.";
 
 function validate(text: string): void {
   if (!text.trim()) throw new Error("empty entry");

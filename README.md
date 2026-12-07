@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/Tigapandax/chaos-2027-akun1/rank.svg)](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
 [![reward](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/Tigapandax/chaos-2027-akun1/reward.svg)](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
 
-In 2027 the corner shop chalkboard says, 'Card machine down, cash only, prices from this morning' — and the queue just nods.
+2027: the corner shop chalkboard says, 'Card down, cash only, prices from this morning' — and the queue just nods.
 
 ## Run it
 
